@@ -1,0 +1,49 @@
+---
+import PortfolioCard from './PortfolioCard.astro';
+import { portfolioItems } from '../data/portfolio';
+---
+<section id="portfolio" class="py-20 md:py-28 bg-faded-gray">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="text-primary-green font-semibold text-sm uppercase tracking-wider">Recent Work</span>
+      <h2 class="mt-2 text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">
+        Real sites. Real businesses. Real bookings.
+      </h2>
+      <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">
+        Every site below was built first, approved by the owner, then launched. Tap any card to visit the live site and see what yours could look like.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mb-16">
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center shadow-sm">
+        <p class="text-3xl md:text-4xl font-extrabold text-primary-green">127+</p>
+        <p class="text-sm text-slate-600 mt-1 font-medium">Sites launched</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center shadow-sm">
+        <p class="text-3xl md:text-4xl font-extrabold text-primary-green">3.2×</p>
+        <p class="text-sm text-slate-600 mt-1 font-medium">Avg. booking lift</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center shadow-sm">
+        <p class="text-3xl md:text-4xl font-extrabold text-primary-green">7 days</p>
+        <p class="text-sm text-slate-600 mt-1 font-medium">Avg. turnaround</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center shadow-sm">
+        <p class="text-3xl md:text-4xl font-extrabold text-primary-green">4.9/5</p>
+        <p class="text-sm text-slate-600 mt-1 font-medium">Owner rating</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {portfolioItems.map((item) => (
+        <PortfolioCard {...item} />
+      ))}
+    </div>
+
+    <div class="mt-16 text-center">
+      <p class="text-slate-600 mb-5 text-lg">Your business could be the next card on this page.</p>
+      <a href="#cta" class="inline-block bg-primary-green hover:bg-green-800 text-white text-base font-semibold px-8 py-4 rounded-full transition shadow-lg shadow-green-500/30">
+        Build my site first — I'll decide after
+      </a>
+    </div>
+  </div>
+</section>

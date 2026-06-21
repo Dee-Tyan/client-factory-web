@@ -1,0 +1,24 @@
+---
+const steps = [
+  { num: '1', title: 'Tell us about your business', body: 'Services, service areas, photos, reviews. Send us whatever you have.' },
+  { num: '2', title: 'We build your free preview', body: 'We create a working sample of your site, fully branded, in [X days].' },
+  { num: '3', title: 'You review it', body: 'If you like it, we launch everything. If not, you owe nothing.' },
+  { num: '4', title: 'Everything goes live', body: 'Website, Google profile, ads, and WhatsApp booking work as one system.' },
+];
+---
+<section class="py-20 md:py-28 bg-faded-green">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">How It Works</h2>
+    </div>
+    <div class="grid md:grid-cols-4 gap-8">
+      {steps.map((step) => (
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+          <div class="w-10 h-10 bg-primary-green text-white rounded-full flex items-center justify-center font-bold mb-4">{step.num}</div>
+          <h3 class="font-bold text-lg text-slate-800 mb-2">{step.title}</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">{step.body}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

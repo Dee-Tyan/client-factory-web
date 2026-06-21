@@ -1,0 +1,12 @@
+---
+import type { FaqItem } from '../data/faq';
+interface Props extends FaqItem {}
+const { question, answer } = Astro.props;
+---
+<details class="group bg-slate-50 rounded-xl p-6 border border-slate-100">
+  <summary class="flex justify-between items-center cursor-pointer">
+    <span class="font-semibold text-slate-800 text-lg">{question}</span>
+    <span class="faq-icon text-primary-green text-2xl font-light">+</span>
+  </summary>
+  <p class="mt-4 text-slate-600 leading-relaxed">{answer}</p>
+</details>

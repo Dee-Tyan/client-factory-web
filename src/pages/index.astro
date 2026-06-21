@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Proof from '../components/Proof.astro';
+import Problem from '../components/Problem.astro';
+import Included from '../components/Included.astro';
+import Guarantee from '../components/Guarantee.astro';
+import HowItWorks from '../components/HowItWorks.astro';
+import IsThisForYou from '../components/IsThisForYou.astro';
+import Portfolio from '../components/Portfolio.astro';
+import Testimonials from '../components/Testimonials.astro';
+import Faq from '../components/Faq.astro';
+import CallToAction from '../components/CallToAction.astro';
+import Footer from '../components/Footer.astro';
+
+const title = 'ClientFactory | We Build Your Website First. You Pay Only If You Love It.';
+const description = 'Get a complete online presence for your local service business. We provide a website that shows up on Google, a Maps listing that brings in calls, and ads aimed at people searching for you right now.';
+---
+
+<BaseLayout title={title} description={description}>
+  <Header />
+  <Hero />
+  <Proof />
+  <Problem />
+  <Included />
+  <Guarantee />
+  <HowItWorks />
+  <IsThisForYou />
+  <Portfolio />
+  <Testimonials />
+  <Faq />
+  <CallToAction />
+  <Footer />
+</BaseLayout>
